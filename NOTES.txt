@@ -1,3 +1,3 @@
 line 1
-version: theirs2
+version: theirs3
 line 3
